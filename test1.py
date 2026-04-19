@@ -11,7 +11,7 @@ def bubble_sort(arr):
     return arr
 
 
-s_in = input("请输入要排序的数字（用空格分隔）: ")
-nums = [int(x) for x in s_in.split()]
+s_in = input("请输入要排序的数字（用逗号分隔）: ")
+nums = [int(x) for x in s_in.split(",")]
 sorted_nums = bubble_sort(nums)
 print("排序后的结果:", sorted_nums)
